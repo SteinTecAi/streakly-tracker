@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>Streakly Tracker — Konto & Daten löschen / Delete Account</title>
+<style>
+  :root {
+    --bg: #FFF8F0;
+    --card: #FFFFFF;
+    --text: #2C2416;
+    --muted: #6B5D4D;
+    --accent: #FF6B35;
+    --border: #E8DCC8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    padding: 32px 0 24px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: var(--accent);
+  }
+  .app-meta {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 0;
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 16px;
+    margin: 20px 0 8px;
+  }
+  ol, ul {
+    padding-left: 22px;
+  }
+  li {
+    margin: 6px 0;
+  }
+  .retention-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  .retention-table th,
+  .retention-table td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .retention-table th {
+    background: #FCF3E3;
+    font-weight: 600;
+  }
+  .cta {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    margin-top: 8px;
+  }
+  .cta:hover { background: #E55A24; }
+  .lang-switch {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .lang-switch a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 12px;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 48px;
+  }
+  code {
+    background: #F5EBD8;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>🔥 Streakly Tracker</h1>
+  <div class="app-meta">App-Entwickler: <strong>Ben Streakly</strong> · Letzte Aktualisierung: 2026-04-23</div>
+</header>
+
+<div class="lang-switch">
+  <a href="#de">Deutsch</a> · <a href="#en">English</a>
+</div>
+
+<!-- ============================================================ -->
+<!-- DEUTSCH                                                       -->
+<!-- ============================================================ -->
+<section id="de">
+  <h2>Konto und Daten löschen</h2>
+
+  <p>
+    Diese Seite erklärt, wie du dein Streakly-Tracker-Konto und alle zugehörigen
+    Daten dauerhaft löschen lässt. Die Löschung ist kostenlos und erfordert
+    keine Begründung.
+  </p>
+
+  <h3>So beantragst du die Löschung</h3>
+
+  <p><strong>Option A — per E-Mail (empfohlen):</strong></p>
+  <ol>
+    <li>Schreibe eine E-Mail an
+      <a href="mailto:delete@streakly.app?subject=Konto%20l%C3%B6schen">delete@streakly.app</a>.</li>
+    <li>Betreff: <code>Konto löschen</code></li>
+    <li>Nenne im Text die <strong>E-Mail-Adresse</strong>, mit der du dich in
+      der App registriert hast. Falls du nur einen Gast-Account ohne E-Mail
+      nutzt, gib stattdessen deinen <strong>Invite-Code</strong> aus
+      <em>Profil → Freunde</em> an.</li>
+    <li>Wir bestätigen den Eingang innerhalb von 72 Stunden und löschen dein
+      Konto innerhalb von <strong>30 Tagen</strong>.</li>
+  </ol>
+
+  <p><strong>Option B — in der App (falls integriert):</strong></p>
+  <ol>
+    <li>Öffne Streakly Tracker.</li>
+    <li>Gehe zu <em>Profil → Account → Konto löschen</em>.</li>
+    <li>Bestätige die Löschung. Dein lokales Gerät wird sofort zurückgesetzt,
+      deine Cloud-Daten werden innerhalb von 30 Tagen endgültig entfernt.</li>
+  </ol>
+
+  <h3>Welche Daten gelöscht werden</h3>
+  <ul>
+    <li>Firebase-Authentifizierungs-Account (E-Mail, Passwort-Hash, UID)</li>
+    <li>Alle Gewohnheiten, Streaks, Check-Ins und Notizen</li>
+    <li>Journal-Einträge</li>
+    <li>Coin-Guthaben und Shop-Inventar</li>
+    <li>Öffentliches Freunde-Profil, Invite-Code, Display-Name</li>
+    <li>Teilnahmen an Gruppen-Challenges</li>
+    <li>Push-Notification-Tokens</li>
+    <li>Geteilte Habit-Vorlagen, die du erstellt hast</li>
+  </ul>
+
+  <h3>Welche Daten wir ggf. behalten müssen</h3>
+  <table class="retention-table">
+    <thead>
+      <tr><th>Datenart</th><th>Aufbewahrung</th><th>Grund</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Kaufbelege (In-App-Käufe, Premium-Abo)</td>
+        <td>bis zu 10 Jahre</td>
+        <td>Handelsgesetzbuch §§ 238, 257 · Abgabenordnung § 147</td>
+      </tr>
+      <tr>
+        <td>Anonymisierte Crash-Reports (Crashlytics)</td>
+        <td>bis zu 90 Tage</td>
+        <td>Produktverbesserung, kein Personenbezug</td>
+      </tr>
+      <tr>
+        <td>Anonymisierte Analytics-Events</td>
+        <td>bis zu 14 Monate</td>
+        <td>Google-Analytics-Standardretention, kein Personenbezug</td>
+      </tr>
+      <tr>
+        <td>Backup-Kopien</td>
+        <td>bis zu 35 Tage</td>
+        <td>Firebase-Backup-Zyklus; werden automatisch überschrieben</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="margin-top: 24px;">
+    <a class="cta" href="mailto:delete@streakly.app?subject=Konto%20l%C3%B6schen">Jetzt Löschung beantragen</a>
+  </p>
+
+  <p style="font-size: 14px; color: var(--muted); margin-top: 24px;">
+    Fragen zum Datenschutz?
+    Siehe unsere <a href="privacy.html">Datenschutzerklärung</a> oder
+    kontaktiere uns unter
+    <a href="mailto:support@streakly.app">support@streakly.app</a>.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<!-- ENGLISH                                                       -->
+<!-- ============================================================ -->
+<section id="en">
+  <h2>Delete Your Account and Data</h2>
+
+  <p>
+    This page explains how to permanently delete your Streakly Tracker account
+    and all associated data. Deletion is free and does not require a reason.
+  </p>
+
+  <h3>How to request deletion</h3>
+
+  <p><strong>Option A — by email (recommended):</strong></p>
+  <ol>
+    <li>Send an email to
+      <a href="mailto:delete@streakly.app?subject=Delete%20account">delete@streakly.app</a>.</li>
+    <li>Subject: <code>Delete account</code></li>
+    <li>Include the <strong>email address</strong> you used to sign up.
+      If you use a guest account without an email, include your
+      <strong>invite code</strong> from <em>Profile → Friends</em> instead.</li>
+    <li>We will confirm receipt within 72 hours and delete your account within
+      <strong>30 days</strong>.</li>
+  </ol>
+
+  <p><strong>Option B — in the app (if available):</strong></p>
+  <ol>
+    <li>Open Streakly Tracker.</li>
+    <li>Go to <em>Profile → Account → Delete account</em>.</li>
+    <li>Confirm. Your local device is reset immediately, cloud data is purged
+      within 30 days.</li>
+  </ol>
+
+  <h3>What gets deleted</h3>
+  <ul>
+    <li>Firebase authentication account (email, password hash, UID)</li>
+    <li>All habits, streaks, check-ins, and notes</li>
+    <li>Journal entries</li>
+    <li>Coin balance and shop inventory</li>
+    <li>Public friends profile, invite code, display name</li>
+    <li>Group challenge participations</li>
+    <li>Push notification tokens</li>
+    <li>Habit templates you shared</li>
+  </ul>
+
+  <h3>What we may have to retain</h3>
+  <table class="retention-table">
+    <thead>
+      <tr><th>Data</th><th>Retention</th><th>Reason</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Purchase receipts (in-app purchases, Premium subscription)</td>
+        <td>up to 10 years</td>
+        <td>Statutory tax/accounting obligations (German HGB §§ 238, 257)</td>
+      </tr>
+      <tr>
+        <td>Anonymized crash reports (Crashlytics)</td>
+        <td>up to 90 days</td>
+        <td>Product improvement, no personal identifiers</td>
+      </tr>
+      <tr>
+        <td>Anonymized analytics events</td>
+        <td>up to 14 months</td>
+        <td>Google Analytics default retention, no personal identifiers</td>
+      </tr>
+      <tr>
+        <td>Backup copies</td>
+        <td>up to 35 days</td>
+        <td>Firebase backup cycle; automatically overwritten</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="margin-top: 24px;">
+    <a class="cta" href="mailto:delete@streakly.app?subject=Delete%20account">Request deletion now</a>
+  </p>
+
+  <p style="font-size: 14px; color: var(--muted); margin-top: 24px;">
+    Privacy questions? See our <a href="privacy.html">Privacy Policy</a> or
+    contact <a href="mailto:support@streakly.app">support@streakly.app</a>.
+  </p>
+</section>
+
+<footer>
+  © 2026 Streakly Tracker · <a href="https://streakly.app">streakly.app</a>
+</footer>
+
+</div>
+</body>
+</html>
